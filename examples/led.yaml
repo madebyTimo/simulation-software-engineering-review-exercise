@@ -1,0 +1,18 @@
+title: LED with button
+components:
+  - id: BAT1
+    type: battery
+    voltage: 9.0
+    pins: {plus: n1, minus: GND}
+  - id: BTN1
+    type: button
+    pins: {a: n1, b: n2}
+  - id: R1
+    type: resistor
+    ohms: 470
+    pins: {a: n2, b: n3}
+  - id: LED1
+    type: led
+    forward_voltage: 2.0
+    max_current: 0.02
+    pins: {anode: n3, cathode: GND}
