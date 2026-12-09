@@ -17,5 +17,5 @@ services:
             - /tmp:exec,size=128m
         volumes:
             - /tmp/.X11-unix:/tmp/.X11-unix
-            - /media/user/.Xauthority:/media/user/.Xauthority:ro
+            - ${HOME}/.Xauthority:/media/user/.Xauthority:ro
         network_mode: none
