@@ -1,0 +1,29 @@
+# folders
+__pycache__/
+.agent/
+.bsp/
+.gradle/
+.idea/
+.kotlin/
+.metals/
+.svelte-kit/
+.temp*/
+.vscode/*
+*.egg-info/
+build/
+builds/
+data-local/
+dist/
+node_modules/
+target/
+test-results/
+
+# files
+.DS_Store
+.env
+.iml
+local.properties
+package-lock.json
+
+# exclude
+!.vscode/launch.json
