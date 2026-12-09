@@ -1,0 +1,21 @@
+name: simcirc
+
+services:
+    simcirc:
+        container_name: simcirc
+        image: simcirc:test
+        build: .
+        mem_limit: 512M
+        environment:
+            - DISPLAY=${DISPLAY:-:0}
+            - QT_QPA_PLATFORM=xcb
+            - XAUTHORITY=/media/user/.Xauthority
+            - XDG_CACHE_HOME=/tmp/.cache
+        command: ["--circuit", "examples/led.yaml"]
+        read_only: true
+        tmpfs:
+            - /tmp:exec,size=128m
+        volumes:
+            - /tmp/.X11-unix:/tmp/.X11-unix
+            - ${HOME}/.Xauthority:/media/user/.Xauthority:ro
+        network_mode: none
